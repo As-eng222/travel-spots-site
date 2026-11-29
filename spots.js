@@ -1,5 +1,6 @@
 // 名所の一覧（最初から入れておくデータ）
-// 入れるのは「ID・都道府県・名前」だけ。他のサイトの説明文や写真は入れない。
+// 入れるのは「ID・都道府県・名前」と、自分の言葉で書いた短い概要（summary）だけ。
+// 他のサイトの説明文や写真はコピーしない。summary はまだ一部の名所だけ。
 //
 // Python で書くとこんな感じ（リストの中に辞書）:
 //   SPOTS = [
@@ -240,11 +241,11 @@ const SPOTS = [
   { id: "okayama-005", prefecture: "岡山県", name: "備中松山城" },
 
   // 広島県
-  { id: "hiroshima-001", prefecture: "広島県", name: "厳島神社" },
-  { id: "hiroshima-002", prefecture: "広島県", name: "原爆ドーム" },
-  { id: "hiroshima-003", prefecture: "広島県", name: "平和記念公園" },
-  { id: "hiroshima-004", prefecture: "広島県", name: "縮景園" },
-  { id: "hiroshima-005", prefecture: "広島県", name: "鞆の浦" },
+  { id: "hiroshima-001", prefecture: "広島県", name: "厳島神社", summary: "海の上に建つ朱色の社殿と大鳥居で知られる、宮島の神社。世界遺産。" },
+  { id: "hiroshima-002", prefecture: "広島県", name: "原爆ドーム", summary: "原爆の被害を今に伝える建物。平和への願いを込めた世界遺産。" },
+  { id: "hiroshima-003", prefecture: "広島県", name: "平和記念公園", summary: "原爆ドームの向かいに広がる公園。資料館や慰霊碑がある。" },
+  { id: "hiroshima-004", prefecture: "広島県", name: "縮景園", summary: "広島市の中心にある大名庭園。池のまわりを歩きながら景色を楽しめる。" },
+  { id: "hiroshima-005", prefecture: "広島県", name: "鞆の浦", summary: "瀬戸内海に面した古い港町。昔ながらの町並みと海の景色が残る。" },
 
   // 山口県
   { id: "yamaguchi-001", prefecture: "山口県", name: "錦帯橋" },
@@ -303,11 +304,11 @@ const SPOTS = [
   { id: "nagasaki-005", prefecture: "長崎県", name: "稲佐山" },
 
   // 熊本県
-  { id: "kumamoto-001", prefecture: "熊本県", name: "日本一の石段（釈迦院御坂遊歩道）" },
-  { id: "kumamoto-002", prefecture: "熊本県", name: "熊本城" },
-  { id: "kumamoto-003", prefecture: "熊本県", name: "阿蘇山" },
-  { id: "kumamoto-004", prefecture: "熊本県", name: "水前寺成趣園" },
-  { id: "kumamoto-005", prefecture: "熊本県", name: "通潤橋" },
+  { id: "kumamoto-001", prefecture: "熊本県", name: "日本一の石段（釈迦院御坂遊歩道）", summary: "山の上の釈迦院へ続く、段数日本一の長い石段。登りきると達成感がある。" },
+  { id: "kumamoto-002", prefecture: "熊本県", name: "熊本城", summary: "加藤清正が築いた城。高く反り返った石垣が見どころ。" },
+  { id: "kumamoto-003", prefecture: "熊本県", name: "阿蘇山", summary: "世界有数の大きなカルデラを持つ火山。まわりに広い草原が広がる。" },
+  { id: "kumamoto-004", prefecture: "熊本県", name: "水前寺成趣園", summary: "東海道五十三次の景色をまねたといわれる庭園。湧き水の池がきれい。" },
+  { id: "kumamoto-005", prefecture: "熊本県", name: "通潤橋", summary: "江戸時代に造られた石造りの水路橋。橋から水を放つ「放水」が有名。" },
 
   // 大分県
   { id: "oita-001", prefecture: "大分県", name: "別府温泉" },
