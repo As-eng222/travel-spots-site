@@ -1,0 +1,18 @@
+/* 読みやすい最低限の見た目 */
+
+body {
+  font-family: sans-serif;
+  max-width: 640px;  /* 横に広がりすぎないように */
+  margin: 0 auto;    /* 画面の真ん中に寄せる */
+  padding: 16px;
+  line-height: 1.6;
+}
+
+h2 {
+  border-bottom: 2px solid #ccc;  /* 都道府県の見出しの下に線を引く */
+  margin-top: 32px;
+}
+
+li {
+  padding: 4px 0;
+}

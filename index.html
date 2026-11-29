@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>観光名所サイト</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>観光名所サイト</h1>
+  <p>行きたい場所・行った場所を記録しよう。</p>
+
+  <!-- ここに app.js が名所の一覧を入れる -->
+  <div id="spot-list"></div>
+
+  <!-- 読み込む順番が大事: 先に spots.js（データ）、次に app.js（それを使う処理） -->
+  <script src="spots.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
